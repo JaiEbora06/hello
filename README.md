@@ -1,3 +1,5 @@
-# Hola, te amo lebron jame
+# Hello
 
-LF JOB ⠀⠀⠀⠀⠀⠀⠀
+- Mapua MCL CCIS Student
+- Bachelor of Science in Computer Science
+- LF JOB
